@@ -1,4 +1,4 @@
-# Agent Guide — laravel-v/session
+# Agent Guide — laravelv/session
 
 Standalone, zero-dependency session package. Keep the surface minimal and
 string-based; drivers (file/database/Redis) must preserve these semantics.

@@ -1,14 +1,14 @@
-# laravel-v/session
+# laravelv/session
 
 Session store for Laravel V (`import session`). In-memory string map with
 `put / get / has / forget / flush`; file/database/Redis drivers build on
-this surface (see roadmap in `laravel-v/laravel`).
+this surface (see roadmap in `laravelv/laravel`).
 
 ## Install
 
 ```sh
 mkdir -p .vmodules
-git clone https://github.com/laravel-v/session .vmodules/session
+git clone https://github.com/laravelv/session .vmodules/session
 git -C .vmodules/session checkout v0.1.0
 ```
 
