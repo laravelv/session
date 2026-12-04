@@ -9,7 +9,7 @@ build on this surface (see roadmap in `laravelv/laravel`).
 ```sh
 mkdir -p .vmodules/laravelv
 git clone https://github.com/laravelv/session .vmodules/laravelv/session
-git -C .vmodules/laravelv/session checkout v0.1.0
+git -C .vmodules/laravelv/session checkout v0.5.0
 ```
 
 ## Use
