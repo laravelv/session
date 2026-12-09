@@ -12,3 +12,11 @@ fn test_session_lifecycle() {
 	s.flush()
 	assert !s.has('a')
 }
+
+fn test_session_sid_rotation() {
+	mut s := new_session()
+	a := s.sid_of()
+	assert a != ''
+	s.rotate_sid()
+	assert s.sid_of() != a
+}
