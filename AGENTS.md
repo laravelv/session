@@ -6,4 +6,4 @@ Standalone, zero-dependency session package: `Session` plus the signed-cookie
 framework (`laravelv/laravel`) imports this package as `laravelv.session`
 and aliases the types in `session_compat.v`.
 
-Verify: `v vet . && v test .` (plus stock 0.5.2 loop before push).
+Verify: `v vet . && v test .` (plus stock 0.5.3 loop before push).
