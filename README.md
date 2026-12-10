@@ -13,7 +13,7 @@ helpers build on this surface in the framework (`laravelv/laravel`).
 ```sh
 mkdir -p .vmodules/laravelv
 git clone https://github.com/laravelv/session .vmodules/laravelv/session
-git -C .vmodules/laravelv/session checkout v0.7.0
+git -C .vmodules/laravelv/session checkout v0.7.1
 ```
 
 ## Use
